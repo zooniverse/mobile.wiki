@@ -1,0 +1,3 @@
+If you want to setup redux debugging and monitoring, the app is equipped with [`remote-redux-devtools`](https://github.com/zalmoxisus/remote-redux-devtools). If you want to monitor redux through the app, check out their list of [monitoring options](https://github.com/zalmoxisus/remote-redux-devtools#monitoring). This is not required to run the app, it is just a development tool.
+
+This tool tends to be a little finicky. If you are having trouble setting it up, try restarting the simulator.
