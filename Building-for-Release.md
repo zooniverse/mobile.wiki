@@ -1,9 +1,9 @@
-### Automated
+## Automated
 Our build scripts are powered by [Fastlane](https://fastlane.tools/). 99% of the time you should use the automated scripts to build and push the Android and iOS apps to Google Beta and Testflight because they will automatically clean the projects and node modules and handle incrementing the build numbers.
 
 That being said, there are few things you will need to do in order to get your dev environment ready to use the build scripts.
 
-#### General Preperation:
+### General Preperation:
 
 - Make sure Ruby is installed on your machine  
 - Install Fastlane using either  
@@ -18,7 +18,7 @@ This will add you github ssh private key to ssh-agent.
 
 
 
-#### iOS Preperations:
+### iOS Preperations:
    Before getting everything setup it is probably worth spending some time understanding how [Fastlane match](https://codesigning.guide/) works.
 
 - Make sure that you have access to the [private repo](https://github.com/zooniverse/mobile-provisioning-profiles) that houses our provisioning profiles.
@@ -50,7 +50,7 @@ One thing to note here is you can must put either 'major', 'minor' or 'patch' in
 
 If everything runs correctly, you will be prompted to enter in a new version number and then the script will build and push your build to PlayStore Beta, where you can eventually promote that build manually for release.
 
-#### Building both
+### Building both
 
 Once both builds are building successfully, you should be able to run:
 
@@ -61,6 +61,6 @@ One thing to note here is you can either put 'major', 'minor' or 'patch' in as p
 This will basically do a clean build and open up the iOS and Android  fastlane scripts in two new windows. Don't forget to answer the prompts the on both of the scripts.
 
 
-### Manual
+## Manual
 
 Manual instructions for [Android](https://docs.google.com/document/d/14yNuwpYofV2m5hYle3zg19fJKUk3ymYU2RkkN75DlF8/) and [iOS](https://docs.google.com/document/d/1kMbryj3tvJhnXkdIgHcnmOJQqwh_VMLspuCFYJfn_0s/edit) can be found in our google drive.
