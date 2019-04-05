@@ -13,5 +13,3 @@ Both the Android and iOS apps can receive push notifications. All of our push no
    * `urgent_notifications`- Notifications for when users help is needed urgently
    * For project-specific notifications just use the project id
 7. Once everything is filled out, select "Send Message", the notification should be sent to both iOS and Android
-
-[![pullreminders](https://pullreminders.com/badge.svg)](https://pullreminders.com?ref=badge)
