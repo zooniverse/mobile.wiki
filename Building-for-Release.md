@@ -25,6 +25,8 @@ This will add you github ssh private key to ssh-agent.
 - Make sure that you have access to the zooniverse Passbolt password manager
 - Download the development and distribution certs from the [Apple Developer Portal](https://developer.apple.com/account/ios/certificate/?teamId=888MXXMABP) to your keychain.
 
+- Follow the instructions in [this readme on our provisioning profiles](https://github.com/zooniverse/mobile-provisioning-profiles).
+
 Now you should be able to run the build script in the main directory.   
 	`./buildiOS.sh patch`
 
