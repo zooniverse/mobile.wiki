@@ -18,4 +18,5 @@ and
 **Remember:** Once you have added your personal auth token to these two files, you do not want git to track those changes on your machine or push them to our mobile repo. To get git to ignore further changes to those files, navigate to the `mobile` repo on your command line and use the following commands:
 
 `$git update-index --assume-unchanged android/sentry.properties`
+
 `$git update-index --assume-unchanged ios/sentry.properties`
