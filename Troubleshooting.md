@@ -14,4 +14,4 @@ $   react-native start --reset-cache
 
 If the app builds fine in dev and from testflight but keeps getting rejected in the app store for crashing on launch:
 
-[](file:///Users/chelseatroy/Desktop/Screen%20Shot%202020-11-01%20at%208.22.24%20PM.png)
+[](https://chelseatroy.com/wp-content/uploads/2020/11/Screen-Shot-2020-11-01-at-8.22.24-PM.png)
