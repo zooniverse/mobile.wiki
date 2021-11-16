@@ -1,0 +1,1 @@
+[This is the sheet](https://docs.google.com/spreadsheets/d/1OrL7IW_RMRCq0-LcMyG9ATaqZsmeRzRVtU4bochYBpY/edit#gid=0) where we keep track of our all-time mobile download number. You may have to update it using the links in the A1 Cell of each of the iOS and Android pages.
