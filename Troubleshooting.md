@@ -12,6 +12,10 @@ $   yarn add react-native-vector-icons
 $   react-native start --reset-cache
 ```
 
+### With react-native-svg:
+
+- You _may_ need to manually link up the `react-native-svg` dependency. Open XCode, and in XCode open `mobile/ios/ZooniverseMobile.xcworkspace`. Follow [these instructions](http://facebook.github.io/react-native/docs/linking-libraries-ios.html#manual-linking) to manually link `RNSVG.xcodeproj`, found at `mobile/node_modules/react-native-svg/ios/RNSVG.xcodeproj`. For our app, you _do_ need to do step 3 in that tutorial, adding `$(SRCROOT)/../node_modules/react-native-svg/ios/RNSVG` to our Header Search Paths for both debug and release at Build Settings > Header Search Paths.
+
 ### If the app builds fine in dev and from testflight but keeps getting rejected in the app store for crashing on launch:
 
 https://chelseatroy.com/wp-content/uploads/2020/11/Screen-Shot-2020-11-01-at-8.22.24-PM.png
