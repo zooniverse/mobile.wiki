@@ -7,4 +7,4 @@ Release 2.9.2 OS and application information:
 - node v10.23.3 (npm v6.14.11)
 - java v11
 - XCode 14.0
-- Android Studio Chipmunk 2021.2.1 Patch 2 (did not work for APK build, used [react-native CLI for APK build](https://reactnative.dev/docs/0.62/signed-apk-android#generating-the-release-apk))
+- Android Studio Chipmunk 2021.2.1 Patch 2 (worked for local dev work, but did not work for APK build, used [react-native CLI for APK build](https://reactnative.dev/docs/0.62/signed-apk-android#generating-the-release-apk))
