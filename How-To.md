@@ -1,1 +1,1 @@
-https://drive.google.com/drive/folders/0B6se4FLGK25CRy1heENIb1NVWDA
+Zooniverse Google Drive How to Mobile: https://drive.google.com/drive/folders/1nckIHXerL-isp8oWsa0F-7Wazp96Y7NY
