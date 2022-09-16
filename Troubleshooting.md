@@ -1,3 +1,7 @@
+
+### iOS Build Troubleshooting:
+- Switch the project to the XCode Legacy Build System as described [here](https://github.com/facebook/react-native/issues/19573) under the section named **"Opting out of the new Xcode build system."**
+
 ### With react-native-vector-icons:
 
 ```
