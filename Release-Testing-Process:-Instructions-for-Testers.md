@@ -20,14 +20,14 @@
 
 * Test all the functions throughout the app. Check that all buttons, links, and other interactive elements work as expected.
 
-* Provide both positive feedback and constructive criticism. This helps us understand both what's working and what needs improvement.
-
 * Pay attention to the app's visual design. Look for any layout issues, text alignment problems, or graphics that don't display correctly.
 
-* In terms of the app's speed and responsiveness, do you notice any laggy or slow areas? Does the app crash or freeze? 
+* In terms of the app's speed and responsiveness, do you notice any laggy or slow areas? Does the app crash or freeze?
+
+* Post your feedback in the #mobile slack channel. Provide both positive feedback and constructive criticism. This helps us understand both what's working and what needs improvement. 
 
 If there are specific features we want tested, we'll post those specifics in the #mobile slack channel. 
 
 ## Reporting Issues
 
-If you notice an issue while testing, post in the Slack thread. Include your device/OS. Through the Slack discussion, mobile dev will help determine whether to open a Github issue, add to a known issue, etc. 
+If you notice an issue while testing, post in the #mobile Slack thread. Include your device/OS. Through the Slack discussion, mobile dev will help determine whether to open a Github issue, add to a known issue, etc. 
