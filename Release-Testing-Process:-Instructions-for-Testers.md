@@ -16,3 +16,18 @@
 2. Provide Chelsea with your email address for that account, so she can add it to our [list of approved testers](https://play.google.com/console/u/0/developers/8991467312106745159/app/4973142002484528899/tracks/internal-testing?tab=testers) in the Google Play Console.
 3. If you are on the list, then when you go to the Play Store and navigate to The Zooniverse app, you will see an update available for the version number of the Beta build!
 
+### General advice on how to approach the testing process: 
+
+* Test all the functions throughout the app. Check that all buttons, links, and other interactive elements work as expected.
+
+* It's helpful to provide both positive feedback and constructive criticism. This can help us understand both what's working and what needs improvement.
+
+* Pay attention to the app's visual design. Look for any layout issues, text alignment problems, or graphics that don't display correctly.
+
+* In terms of the app's speed and responsiveness, do you notice any laggy or slow areas? Does the app crash or freeze? 
+
+If there are specific features we want tested, we'll post those specifics in the #mobile slack channel. 
+
+## Reporting Issues
+
+If you notice an issue while testing, post in the Slack thread. Include your device/OS. Through the Slack discussion, mobile dev will help determine whether to open a Github issue, add to a known issue, etc. 
