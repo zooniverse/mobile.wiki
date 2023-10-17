@@ -3,7 +3,7 @@
 ### iOS.
 
 1. Find your Apple account credentials because you're going to need these. 
-2. Chelsea (or whomever the mobile developer is) needs to add your apple account to the list of approved people in the [Users and Access Area on the Apple Developer Portal](https://appstoreconnect.apple.com/access/users). Send her the email address of your apple account. This is not your work email: it's the email that you use to sign in when you buy things from the app store on iOS devices. This is probably your personal email. We know, it's not a good system.
+2. Mobile dev will add your apple account to the list of approved people in the [Users and Access Area on the Apple Developer Portal](https://appstoreconnect.apple.com/access/users). DM the mobile dev the email address of your apple account. This is the email that you use to sign in when you buy things from the app store on iOS devices. This is probably your personal email. We know, it's not a good system.
 3. Download the [Testflight application](https://apps.apple.com/us/app/testflight/id899247664).
 4. Sign into the Testflight application using your Apple account credentials.
 5. You will then see a screen that shows the apps you have access to beta test, and you can tap on them to open them:
