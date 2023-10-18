@@ -24,7 +24,7 @@
 
 * In terms of the app's speed and responsiveness, do you notice any laggy or slow areas? Does the app crash or freeze?
 
-* Post your feedback in the #mobile slack channel. Provide both positive feedback and constructive criticism. This helps us understand both what's working and what needs improvement. 
+* Post your feedback in the #mobile slack channel. Provide both positive feedback and constructive criticism. This helps us understand both what's working and what needs improvement. Please note the build # that you are testing with. This can be found in TestFlight where if it says the version is "2.10.0 (5)" then the build # is 5. It also helpful to note if the issue is a new issue or existing issue. This can be confirmed by deleting the app, redownloading it from the App store (outside of TestFlight), and then seeing if you can reproduce the issue. Any steps that can be provided to reproduce the issue will speed up the resolution process.
 
 If there are specific features we want tested, we'll post those specifics in the #mobile slack channel. 
 
