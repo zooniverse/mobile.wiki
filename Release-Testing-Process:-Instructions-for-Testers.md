@@ -16,6 +16,8 @@
 2. Provide mobile dev with your email address for that account, so they can add it to our [list of approved testers](https://play.google.com/console/u/0/developers/8991467312106745159/app/4973142002484528899/tracks/internal-testing?tab=testers) in the Google Play Console.
 3. If you are on the list, then when you go to the Play Store and navigate to The Zooniverse app, you will see an update available for the version number of the Beta build!
 
+Note: if you're not seeing the latest version of the app in Android, close Google Play, go to Settings for your device then click "Apps", then click on Google Play Store, then Storage & Cache, and then clear cache. Reopen Google Play, search for the app and check again.
+
 ### General advice on how to approach the testing process: 
 
 * Test all the functions throughout the app. Check that all buttons, links, and other interactive elements work as expected.
