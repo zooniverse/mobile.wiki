@@ -1,4 +1,8 @@
-Current instructions (January 2024): see [this Google Doc](https://docs.google.com/document/d/1sFok_Rp1mMrYGjI2aFxNXBGFo5erln-QGc3Ptya-aok/edit?usp=drive_link) for instructions.
+# Current instructions (January 2024):
+
+See [this Google Doc](https://docs.google.com/document/d/1sFok_Rp1mMrYGjI2aFxNXBGFo5erln-QGc3Ptya-aok/edit?usp=drive_link) for instructions.
+
+***
 
 Previous instructions (circa 2019):
 
