@@ -1,3 +1,7 @@
+Current instructions (January 2024): see [this Google Doc](https://docs.google.com/document/d/1sFok_Rp1mMrYGjI2aFxNXBGFo5erln-QGc3Ptya-aok/edit?usp=drive_link) for instructions.
+
+Previous instructions (circa 2019):
+
 Both the Android and iOS apps can receive push notifications. All of our push notification sending is handled through [Firebase](https://firebase.google.com/). If you want to send push notifications, it's fairly easy, just follow these instructions:
 
 1. Log in to the [Firebase console](https://console.firebase.google.com) with the account `android@zooniverse.org` (password is in passbolt)
