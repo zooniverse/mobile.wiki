@@ -1,6 +1,6 @@
-# Current instructions (January 2024):
+**Current instructions (January 2024):**
 
-See [this Google Doc](https://docs.google.com/document/d/1sFok_Rp1mMrYGjI2aFxNXBGFo5erln-QGc3Ptya-aok/edit?usp=drive_link) for instructions.
+See [this Google Doc](https://docs.google.com/document/d/1sFok_Rp1mMrYGjI2aFxNXBGFo5erln-QGc3Ptya-aok/edit?usp=drive_link) for instructions on how to use Firebase Console.
 
 ***
 
