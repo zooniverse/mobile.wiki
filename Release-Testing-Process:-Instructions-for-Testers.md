@@ -2,18 +2,16 @@
 
 ### iOS.
 
-1. Find your Apple account credentials because you're going to need these. 
-2. Mobile dev will add your apple account to the list of approved people in the [Users and Access Area on the Apple Developer Portal](https://appstoreconnect.apple.com/access/users). DM the mobile dev the email address of your apple account. This is the email that you use to sign in when you buy things from the app store on iOS devices. This is probably your personal email. We know, it's not a good system.
+1. Find your Apple account credentials because you're going to need these. This is the email that you use to sign in when you buy things from the app store on iOS devices, and is probably your personal email.
+2. Mobile dev will add your apple account to the [Zoo Team Testers group](https://appstoreconnect.apple.com/teams/69a6de80-44f7-47e3-e053-5b8c7c11a4d1/apps/1194130243/testflight/groups/424d9278-493c-478e-9743-29266ff988b7) used for external testing. Alternately, individuals can use the following link to join the group on their own: [https://testflight.apple.com/join/zgSVaUv4](https://testflight.apple.com/join/zgSVaUv4).
 3. Download the [Testflight application](https://apps.apple.com/us/app/testflight/id899247664).
 4. Open the TestFlight app and enter the redeem code. You can be signed into any Apple account at this point as long as you have the redeem code. If you do not have a redeem code reach out to Mobile dev to have the redeem code resent.
-5. You will then see a screen that shows the apps you have access to beta test, and you can tap on them to open them:
-
-![](https://chelseatroy.com/wp-content/uploads/2022/01/Screen-Shot-2022-01-30-at-9.45.46-AM.png)
+5. From TestFlight, you can choose to download and install the pre-release version of the app and test its functionality.
 
 ### Android:
 
 1. Find your Google account details that you use to buy things in the Android play store.
-2. Provide mobile dev with your email address for that account, so they can add it to our [list of approved testers](https://play.google.com/console/u/0/developers/8991467312106745159/app/4973142002484528899/tracks/internal-testing?tab=testers) in the Google Play Console.
+2. Provide mobile dev with your email address for that account, so they can add it to our [list of approved internal testers](https://play.google.com/console/u/3/developers/6801933822150938802/app/4973142002484528899/tracks/internal-testing?tab=testers) in the Google Play Console.
 3. If you are on the list, then when you go to the Play Store and navigate to The Zooniverse app, you will see an update available for the version number of the Beta build!
 
 Note: if you're not seeing the latest version of the app in Android, close Google Play, go to Settings for your device then click "Apps", then click on Google Play Store, then Storage & Cache, and then clear cache. Reopen Google Play, search for the app and check again.
